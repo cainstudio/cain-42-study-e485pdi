@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e485-pdi1-primitive-identification-2026-12-01",
+  "seal": "OMEGA-000001486",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T02:07:50Z",
+  "sealed_merkle_root": "2a5610ad90d74e50d2bdb1148254b8f8425534907a54b929722307df1e548a33",
+  "root_matches": true,
+  "study_verdict": "PRIMITIVE_DISAMBIGUATION_SUPPORTED"
+ }
+]

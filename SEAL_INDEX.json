@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e485-pdi1-primitive-identification-2026-12-01": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e485-pdi1-primitive-identification-2026-12-01/",
+   "decision_id": "fd_3019db9c863b47ecb6c6c1d5",
+   "ip_flagged": 0,
+   "merkle_root": "2a5610ad90d74e50d2bdb1148254b8f8425534907a54b929722307df1e548a33",
+   "seal_label": "OMEGA-000001486",
+   "seal_number": 1486,
+   "sealed_at": "2026-12-01T02:07:50Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_pdi1_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}
